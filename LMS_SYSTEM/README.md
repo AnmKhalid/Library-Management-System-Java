@@ -123,7 +123,7 @@ Keep a backup of the `data/` folder if you want to preserve records. The Admin *
 ## Project structure
 
 ```text
-LMSYSTEMBOB/
+LMS_SYSTEM/
 ├── src/                 # Java source files
 ├── screenshots/         # Login, user and admin screenshots
 ├── data/                # Local text-file records
