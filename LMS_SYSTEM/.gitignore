@@ -1,0 +1,17 @@
+# Java build output
+out/
+*.class
+
+# Runtime data: keep only the demo Admin seed record
+/data/*
+!/data/
+!/data/Users.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
