@@ -6,9 +6,9 @@ A desktop-based Library Management System developed in Java Swing as an academic
 
 ### Login and registration
 
-![Login screen](screenshots/01-login.png)
+![Login screen](LMS_SYSTEM/screenshots/01-login.png)
 
-![New user registration](screenshots/02-registration.png)
+![New user registration](LMS_SYSTEM/screenshots/02-registration.png)
 
 ### Normal User dashboard and operations
 
