@@ -12,29 +12,29 @@ A desktop-based Library Management System developed in Java Swing as an academic
 
 ### Normal User dashboard and operations
 
-![Normal User dashboard](screenshots/03-user-dashboard.png)
+![Normal User dashboard](LMS_SYSTEM/screenshots/03-user-dashboard.png)
 
-![Search books](screenshots/04-search-book.png)
+![Search books](LMS_SYSTEM/screenshots/04-search-book.png)
 
-![Place an order](screenshots/05-place-order.png)
+![Place an order](LMS_SYSTEM/screenshots/05-place-order.png)
 
-![Borrow a book](screenshots/06-borrow-book.png)
+![Borrow a book](LMS_SYSTEM/screenshots/06-borrow-book.png)
 
-![Calculate a fine](screenshots/07-calculate-fine.png)
+![Calculate a fine](LMS_SYSTEM/screenshots/07-calculate-fine.png)
 
-![Return a book](screenshots/08-return-book.png)
+![Return a book](LMS_SYSTEM/screenshots/08-return-book.png)
 
 ### Admin dashboard and operations
 
-![Admin login with demo credentials](screenshots/09-admin-login.png)
+![Admin login with demo credentials](LMS_SYSTEM/screenshots/09-admin-login.png)
 
-![Admin dashboard](screenshots/10-admin-dashboard.png)
+![Admin dashboard](LMS_SYSTEM/screenshots/10-admin-dashboard.png)
 
-![Add a new book](screenshots/11-admin-add-book.png)
+![Add a new book](LMS_SYSTEM/screenshots/11-admin-add-book.png)
 
-![Delete a book](screenshots/12-admin-delete-book.png)
+![Delete a book](LMS_SYSTEM/screenshots/12-admin-delete-book.png)
 
-![Search book result](screenshots/13-admin-search-book-result.png)
+![Search book result](LMS_SYSTEM/screenshots/13-admin-search-book-result.png)
 
 ## Features
 
